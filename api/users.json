@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin",
+      "email": "admin@example.com",
+      "createdAt": "2023-11-15T12:00:00Z"
+    }
+  ]
+}
